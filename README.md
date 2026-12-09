@@ -42,3 +42,8 @@ Manager – Мобильное приложение для сотруднико�
 ### 8. [Проекты по дизайну] https://github.com/olesya098/Design_Projects
 
 Сборка моих проектов по дизайну в figma
+
+Web - сайты
+### 9. [Dungeon-crawl] https://olesya098.github.io/Dungeon-crawl_website/
+
+Сайт по игре, сделанной на основе Godot. Репозеторий игры: https://github.com/olesya098/Dungeon-Crawl
